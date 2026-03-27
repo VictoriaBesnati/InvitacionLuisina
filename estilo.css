@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Caramel&family=Carrois+Gothic+SC&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+    font-family: 'Carrois Gothic SC', sans-serif;
+    background-color: #FAF9F5;
+    color: #4b3f72;
+    text-align: center;
+}
+
+/* HEADER */
+
+header {
+    position: relative;
+    padding: 8rem 0 0 0;
+    background-image: 
+        linear-gradient(rgba(250, 249, 245, 0.6), rgba(250, 249, 245, 0.6)),
+        url("Imagenes/Group 24.png");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* TITULO IMG */
+.titulo {
+    width: 90%;
+    max-width: 500px;
+}
+
+/* IMAGEN HEADER */
+header img:last-child {
+    width: 100%;
+}
+
+/* CONTENIDO */
+.brillos {
+    background-image: url("Imagenes/Rectangle 44.png");
+    background-color: #A549C0;
+    background-size: cover;
+    padding: 4rem 0 0 0;
+}
+
+/* SECCIONES */
+section {
+    padding: 4rem 0;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* TITULOS */
+h3 {
+    font-size: 2.6rem;
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+}
+
+/* 🎯 FECHA PERFECTAMENTE CENTRADA */
+
+
+
+/* UBICACION */
+section h2 {
+    font-size: 2.6rem;
+    margin: 1rem 0;
+    padding-top: 4rem;
+}
+
+p {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+.fecha{
+    width: 70%;
+    padding-bottom: 8rem;
+}
+/* BOTON */
+.btn {
+    display: inline-block;
+    background-color: #4b3f72;
+    color: white;
+    text-decoration: none;
+
+    padding: 1.6rem 2.8rem;
+    border-radius: 30px;
+
+    font-size: 2rem;
+    transition: all 0.3s ease;
+    margin-top: 2rem;
+}
+
+/* hover */
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #5d4f8f;
+}
+
+/* click */
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* IMAGEN FINAL */
+section img {
+    width: 100%;
+    margin-top: 2rem;
+}
+.final {
+    padding: 10%;
+    background-image: url(Imagenes/Group\ 25.png);
+        background-size: cover;
+        background-position: center center;
+}
+/* FOOTER */
+footer {
+    padding: 2rem;
+    background-color: #A549C0;
+}
+.ultimo {
+    padding: 0;
+}
+
+/* ✨ ESTRELLAS */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: radial-gradient(white 2px, transparent 2px);
+    background-size: 40px 40px;
+    opacity: 0.2;
+    z-index: -1;
+}
+
+/* 📱 MOBILE FIRST → ya está optimizado */
+
+/* 💻 TABLET */
+@media (min-width: 768px) {
+    header {
+        padding: 10rem 2rem 6rem;
+    }
+
+    .fecha-dia {
+        font-size: 6rem;
+    }
+
+    section h2 {
+        font-size: 2.8rem;
+    }
+}
+
+/* 🖥️ PC */
+@media (min-width: 1024px) {
+
+    header {
+        flex-direction: row;
+        justify-content: center;
+        gap: 5rem;
+    }
+
+    .titulo {
+        max-width: 400px;
+    }
+
+    header img:last-child {
+        max-width: 350px;
+    }
+
+    section {
+        padding: 6rem 2rem;
+    }
+
+    .fecha-container {
+        gap: 4rem;
+    }
+}
